@@ -7,7 +7,7 @@ Each entry says, in plain words: what was built, what was tested, and what is ne
 
 | Milestone | What it covers | Status |
 |---|---|---|
-| 0 | Project, signing key, automatic build and release, welcome screen | Built and tested. First release goes out once the 3 secrets are added and this work is merged into main |
+| 0 | Project, signing key, automatic build and release, welcome screen | Done. CallMind 1.0.1 published and verified |
 | 1 | Sign-in, Gemini key entry and backup, Drive folders, Settings, update checker | Not started |
 | 2 | Record button, import, folder watching, skip list | Not started |
 | 3 | Processing queue, first listening pass, confirmation card, Conversation screen, save to Drive | Not started |
@@ -15,6 +15,24 @@ Each entry says, in plain words: what was built, what was tested, and what is ne
 | 5 | Daily memo, reminders, phone calendar events | Not started |
 | 6 | Search and export | Not started |
 | 7 | Design polish, app lock, spending cap, battery walkthrough, diagnostics | Not started |
+
+---
+
+## 2026-12-19 — First release: CallMind 1.0.1
+
+**What was built**
+- Merged Milestone 0 into main. The release workflow published **CallMind 1.0.1** under the repository's Releases, with the app file `CallMind-1.0.1.apk` (1.4 MB) attached.
+
+**What was tested**
+- First attempt stopped at its safety check because the `KEY_ALIAS` secret was missing. Nothing was published. The owner added it and re-ran the build, and it passed.
+- Downloaded the published APK and checked it independently: signed with the CallMind key (SHA-1 `F5:00:0B:D7:…:DF:E9:AE` matches), package `com.arjundixit.callmind`, version 1.0.1, Android 10 and newer.
+
+**What is next**
+- Milestone 1 (sign-in, Gemini key, Drive folders, Settings, update checker) waits for the owner's go-ahead.
+
+**Notes for future sessions**
+- Claude cannot re-run GitHub Actions builds or read or set secrets from its session (GitHub refuses it). A new release starts only when a change lands on main, or when the owner clicks "Re-run" in the Actions tab.
+- Every change merged into main publishes a new version, including changes to notes like this file.
 
 ---
 
@@ -40,7 +58,7 @@ Each entry says, in plain words: what was built, what was tested, and what is ne
 - Not yet tested: the release workflow itself. It runs for the first time when this work is merged into main.
 
 **What is next**
-- Owner: add the 3 secrets in GitHub (Settings → Secrets and variables → Actions), then merge. The first release, CallMind 1.0.1, appears under Releases a few minutes later.
+- Owner: add the 3 secrets in GitHub (Settings → Secrets and variables → Actions), then merge. (Done; see the entry above.)
 - Milestone 1 (sign-in, Gemini key, Drive folders, Settings, update checker) waits for the owner's go-ahead.
 
 **Open points for the owner**
