@@ -1,0 +1,10 @@
+# Build output and local machine files (never committed)
+.gradle/
+build/
+/local.properties
+/.idea/
+*.iml
+.DS_Store
+/captures/
+.kotlin/
+# keystore/release.jks IS committed on purpose; its passwords live only in GitHub secrets.
