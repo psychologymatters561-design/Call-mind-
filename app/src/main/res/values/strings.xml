@@ -1,5 +1,0 @@
-<resources>
-    <string name="app_name">CallMind</string>
-    <string name="welcome_tagline">Every conversation, remembered.</string>
-    <string name="welcome_version">Version %1$s</string>
-</resources>
